@@ -1,2 +1,33 @@
-# Non-Blocking-LED-Timer
- Arduino project demonstrating non-blocking LED control using millis().
+ Non-Blocking LED Timer using Arduino
+
+Project Overview
+
+This project demonstrates controlling two LEDs independently using Arduino millis() function without using delay().
+
+Components Used
+
+- Arduino Uno
+- 2 LEDs
+- 2 Resistors
+- Jumper Wires
+
+Working Principle
+
+- LED 1 (Pin 12) blinks every 1 second.
+- LED 2 (Pin 13) blinks every 500 milliseconds.
+- Both LEDs operate independently.
+
+Concepts Learned
+
+- Arduino Programming
+- millis() Function
+- Non-Blocking Programming
+- Independent LED Control
+
+Wokwi Simulation
+https://wokwi.com/projects/483727380474799105
+
+
+Project Outcome
+
+Successfully implemented independent LED blinking using non-blocking timers without delay().
